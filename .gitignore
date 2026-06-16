@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Generated synthetic datasets (reproducible via scripts/generate_data.py)
+data/*.npz
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Keep results/ committed (small figures + metrics) but ignore stray caches.
+.ipynb_checkpoints/

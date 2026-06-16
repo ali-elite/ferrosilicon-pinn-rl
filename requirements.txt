@@ -1,0 +1,10 @@
+# Core dependencies (CPU-only; tested on Python 3.8).
+# Pinned lower bounds are conservative; the versions in the comments are the
+# ones the repository was developed and verified against.
+numpy>=1.21,<1.25        # tested: 1.24.3
+scipy>=1.7,<1.11         # tested: 1.10.1
+torch>=1.13             # tested: 2.4.1 (CPU build)
+matplotlib>=3.4         # tested: 3.x
+
+# No gymnasium / stable-baselines3 required: the RL environment and a compact
+# PPO are implemented in pure PyTorch + NumPy to keep the install light.
