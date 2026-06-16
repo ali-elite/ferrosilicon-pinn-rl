@@ -8,8 +8,8 @@ for a **ferrosilicon (FeSi-75) submerged-arc furnace (SAF)** that
    neural network (PINN)**, and
 2. learns an energy-saving control policy with **observational reinforcement
    learning (RL)** — behaviour-cloning a logged operator, then PPO fine-tuning —
-   to **reduce specific energy consumption (kWh/ton)** while **maintaining or
-   improving silicon purity (Si %)**.
+   to **reduce specific energy consumption (kWh/ton)** while **keeping silicon
+   purity (Si %) on-spec**.
 
 > ### Data & ethics statement
 > This repository uses **only synthetic, self-generated data** produced by a
