@@ -1,0 +1,9 @@
+{
+  "U_recovered": 1506.3564453125,
+  "U_recovery_error_pct": 0.42376302083333334,
+  "U_true": 1500.0,
+  "forward_rmse_K": 7.71616250372977,
+  "inverse_rmse_K": 9.820054408181118,
+  "n_data_points": 18,
+  "noise_K": 15.0
+}

@@ -1,0 +1,12 @@
+{
+  "alloy_mass_kg": 1079.6452961595064,
+  "operating_point": {
+    "T_set_C": 2150,
+    "charge_ratio": 1.95,
+    "electrode_depth": 0.65
+  },
+  "peak_temperature_C": 2140.5655097457316,
+  "purity_si_pct": 75.30696446745108,
+  "recovery": 0.964967806107952,
+  "specific_energy_kwh_per_ton": 9410.779664714308
+}

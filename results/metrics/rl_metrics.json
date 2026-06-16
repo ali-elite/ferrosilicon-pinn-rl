@@ -1,0 +1,29 @@
+{
+  "bc_ppo": {
+    "purity_si_pct": 74.92080335217128,
+    "recovery": 0.9786167247677376,
+    "sec_std": 53.23539536163271,
+    "specific_energy_kwh_per_ton": 9023.90918280697
+  },
+  "behaviour_cloning": {
+    "purity_si_pct": 75.50164660481865,
+    "recovery": 0.9820638878384675,
+    "sec_std": 54.04876673027186,
+    "specific_energy_kwh_per_ton": 9547.468223063384
+  },
+  "expert": {
+    "purity_si_pct": 75.36025138783538,
+    "recovery": 0.9818968665048139,
+    "specific_energy_kwh_per_ton": 9628.333012901032
+  },
+  "meets_purity_spec": true,
+  "ppo_iterations": 200,
+  "ppo_scratch": {
+    "purity_si_pct": 73.82620883189908,
+    "recovery": 0.9693664970346425,
+    "sec_std": 33.02805085731184,
+    "specific_energy_kwh_per_ton": 8437.420939643027
+  },
+  "purity_target_pct": 74.0,
+  "specific_energy_reduction_pct": 6.2775542690950985
+}
